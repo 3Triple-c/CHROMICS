@@ -1,0 +1,75 @@
+.book-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px auto;
+}
+
+.chromics-book {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.page {
+  background: #fffdf8;
+  border: 1px solid #ddd;
+}
+
+.page-content {
+  padding: 40px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.page-header {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #444;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 10px;
+}
+
+.page-text {
+  flex-grow: 1;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+.page-footer {
+  text-align: right;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.page-cover {
+  background: linear-gradient(135deg, #6c63ff, #4f46e5);
+  color: white;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page-cover .page-content {
+  padding: 0;
+}
+
+.cover-text {
+  padding: 30px;
+}
+
+.cover-text h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.cover-text h3 {
+  font-weight: 400;
+  margin-bottom: 5px;
+}
+
+.cover-text p {
+  font-style: italic;
+}

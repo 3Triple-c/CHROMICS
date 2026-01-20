@@ -1,0 +1,194 @@
+/* Section */
+.gallery-section {
+  padding: 5rem 1rem;
+  background: #f8f8f8;
+}
+
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Header */
+.gallery-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.gallery-title {
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #e63946;
+  margin-bottom: 1rem;
+  text-shadow: 3px 3px 0 #000;
+}
+
+.gallery-tagline {
+  display: inline-block;
+  background: #fff;
+  color: black;
+  border: 3px solid #071423;
+  padding: 1.2rem;
+  /* border-radius: 12px; */
+  box-shadow: 5px 5px 0 #000;
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Card */
+.gallery-card {
+  color: #071423;
+  background: #fff;
+  box-shadow: 6px 6px 0 #000;
+  border: 3px solid #071423;
+  padding: 1.5rem;
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  animation: fadeInUp 0.8s ease forwards;
+  opacity: 0;
+  transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Character image */
+.character-img-wrapper {
+  position: relative;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.character-img {
+  width: 100%;
+  height: 16rem;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.character-img:hover {
+  transform: scale(1.1);
+}
+
+.rarity-badge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: #ffb703;
+  border: 2px solid #071423;
+  padding: 0.2rem 0.6rem;
+  font-weight: bold;
+  font-size: 0.8rem;
+  box-shadow: 2px 2px 0 #000;
+}
+
+/* Info */
+.character-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e63946;
+  margin-bottom: 0.8rem;
+}
+
+.traits,
+.colors {
+  margin-bottom: 1rem;
+}
+
+.traits h4,
+.colors h4 {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.traits-list,
+.colors-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.trait,
+.color {
+  background: #f1fa8c;
+  border: 2px solid #071423;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+/* Buttons */
+.btn-panel {
+  display: block;
+  width: 100%;
+  background: #212121;
+  border: 3px solid #071423;
+  padding: 0.6rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.btn-panel:hover {
+  transform: scale(1.05);
+  background: #ffb703;
+}
+
+.gallery-footer {
+  text-align: center;
+}
+
+.btn-accent {
+  font-size: 1.2rem;
+  padding: 0.8rem 1.6rem;
+  background: #e63946;
+  color: #fff;
+  border: 3px solid #071423;
+  box-shadow: 6px 6px 0 #000;
+  font-family: "Comic Sans MS", "Comic Neue", cursive;
+  font-weight: bold;
+  cursor: pointer;
+  /* transition: transform 0.2s ease, background 0.2s ease; */
+}
+
+.btn-accent:hover {
+  background: #d62828;
+  transform: scale(1.1);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
